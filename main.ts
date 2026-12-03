@@ -12,9 +12,9 @@ const OUT = "/output/entry.txt";
 // The truth, part by part: the scene first,
 // then the reason nobody says out loud.
 const PARTS = [
-  "Most meetings exist",
-  "so nobody has to be the one",
-  "who made the decision alone.",
+  "Your calendar is full of meetings about work,",
+  "but the actual work only happens",
+  "in the panicked hour after everyone logs off.",
 ];
 const LINE = PARTS.join(" ");
 
